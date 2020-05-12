@@ -1,8 +1,8 @@
-CSS
+#CSS
 ## 5月11日
 [仕様によるページ作り](https://boxkun001.github.io/training/CSSTraining/)
 
-JavaScript
+#JavaScript
 ## 5月12日
 [DOM イベント](DOM-イベント)  
 [document.write](document.write)  
