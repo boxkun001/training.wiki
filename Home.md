@@ -1,14 +1,11 @@
 # CSS
-## 5月7日
+## 5月7日, 5月8日
 CSSの練習問題
 [01](https://boxkun001.github.io/training/Practice/CSS/A01.html), 
 [02](https://boxkun001.github.io/training/Practice/CSS/A02.html), 
 [03](https://boxkun001.github.io/training/Practice/CSS/A03.html), 
 [04](https://boxkun001.github.io/training/Practice/CSS/A04.html), 
-[05](https://boxkun001.github.io/training/Practice/CSS/A05.html)
-
-## 5月8日
-CSSの練習問題
+[05](https://boxkun001.github.io/training/Practice/CSS/A05.html)  
 [06](https://boxkun001.github.io/training/Practice/CSS/A06.html), 
 [07](https://boxkun001.github.io/training/Practice/CSS/A07.html), 
 [08](https://boxkun001.github.io/training/Practice/CSS/A08.html)  
