@@ -1,1 +1,1 @@
-Welcome to the training wiki!
+[DOM イベント](学んだこと)  
