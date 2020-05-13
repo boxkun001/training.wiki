@@ -28,5 +28,5 @@ CSSの練習問題
 ## 5月13日
 [変数](Javascriptの変数)  
 [型変換](Javascriptの型変換)  
-[配列](Javascriptの配列)  
+[配列](JavaScriptの配列(作成中))  
 [オブジェクトの宣言](Javascriptのオブジェクト)  
