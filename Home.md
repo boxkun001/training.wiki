@@ -22,7 +22,7 @@ CSSの練習問題
 [console.log](console.log)  
 [ステートメント](Javascriptのステートメント)  
 [データ型](Javascriptのデータ型)  
-[プロパティとメソッド](Javascriptのオブジェクト)  
+[プロパティとメソッド](Javascriptのオブジェクト#オブジェクト)  
 [リテラル](Javascriptのリテラル)  
 サンプルの実行  
 ## 5月13日
@@ -32,6 +32,6 @@ CSSの練習問題
 
 [型変換](Javascriptの型変換)  
 [配列](JavaScriptの配列)  
-[オブジェクトの宣言](Javascriptのオブジェクト)  
+[オブジェクトの宣言](Javascriptのオブジェクト#定義)  
 [Strictモード](Strictモード)  
 練習問題
