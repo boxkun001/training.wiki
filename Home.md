@@ -27,7 +27,7 @@ CSSの練習問題
 サンプルの実行  
 ## 5月13日
 [変数](Javascriptの変数)  
-* [宣言](JavaScriptの宣言(作成中))
+* [宣言](JavaScriptの宣言)
 * [スコープ](Javascriptのスコープ)
 
 [型変換](Javascriptの型変換)  
