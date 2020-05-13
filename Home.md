@@ -35,4 +35,5 @@ CSSの練習問題
 [オブジェクトの宣言](Javascriptのオブジェクト#定義)  
 [Strictモード](Strictモード)  
 練習問題  
-[01](https://boxkun001.github.io/training/Practice/JavaScript/200513_01.htm)
+[01](https://boxkun001.github.io/training/Practice/JavaScript/200513_01.htm), 
+[02](https://boxkun001.github.io/training/Practice/JavaScript/200513_02.htm)
