@@ -31,4 +31,5 @@ JavaScriptの標準仕様として規定されているオブジェクトとし�
 
 ### Dateオブジェクト
 日時を扱うビルトインオブジェクト  
+詳しいメソッドの説明は[ここ](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Date)で
 
