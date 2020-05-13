@@ -31,7 +31,7 @@ CSSの練習問題
 * [スコープ](Javascriptのスコープ)
 
 [型変換](Javascriptの型変換)  
-[配列](JavaScriptの配列(作成中))  
+[配列](JavaScriptの配列)  
 [オブジェクトの宣言](Javascriptのオブジェクト)  
 [Strictモード](Strictモード)  
 練習問題
