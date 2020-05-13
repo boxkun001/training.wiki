@@ -26,5 +26,5 @@ CSSの練習問題
 [リテラル](Javascriptのリテラル)  
 サンプルの実行  
 ## 5月13日
-[変数](Javascriptの変数)
+[変数](Javascriptの変数)  
 [オブジェクトの宣言](Javascriptのオブジェクト)  
