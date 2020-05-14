@@ -13,7 +13,7 @@
 ## 説明
 * **列挙可能プロパティに対してのみ**反復されます。  
 Array や Object のようなビルトインのコンストラクタから生成したオブジェクトは  
-String の indexOf メソッドや Object の toString メソッドといった、  
+String の `indexOf` メソッドや Object の `toString` メソッドといった、  
 Objet.prototype や String.prototype から列挙可能でないプロパティを継承しています  
 * 任意の順序でオブジェクトのプロパティに対して反復します
 * なので配列の繰り返しでもただデータであるインデックスの順番ではなく任意の順序で反復します  
