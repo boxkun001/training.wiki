@@ -28,8 +28,8 @@
 
 ## 5月13日
 * [変数](Javascriptの変数)  
--[宣言](JavaScriptの宣言)  
--[スコープ](Javascriptのスコープ)
+－[宣言](JavaScriptの宣言)  
+－[スコープ](Javascriptのスコープ)
 * [型変換](Javascriptの型変換)  
 * [配列](JavaScriptの配列)  
 * [オブジェクトの宣言](Javascriptのオブジェクト#定義)  
@@ -41,6 +41,6 @@
 ## 5月14日
 * [演算子](JavaScriptの演算子)  
 * 条件分岐  
--[三項演算子](JavaScriptの演算子#三項演算子)  
--[if](if(JavaScript))  
--[switch](switch(JavaScript))  
+－[三項演算子](JavaScriptの演算子#三項演算子)  
+－[if](if(JavaScript))  
+－[switch](switch(JavaScript)) 
