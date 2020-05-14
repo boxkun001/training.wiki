@@ -38,7 +38,7 @@ $ 全ての api 通信完了
 になる。
 
 
-もしこれをfor await...ofを使わずに
+もしこれを`for await...of`を使わずに
 ```javascript
 const names = ['a', 'b', 'c', 'd'];
 
