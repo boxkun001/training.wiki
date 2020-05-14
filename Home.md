@@ -30,7 +30,6 @@
 * [変数](Javascriptの変数)  
 -[宣言](JavaScriptの宣言)  
 -[スコープ](Javascriptのスコープ)
-
 * [型変換](Javascriptの型変換)  
 * [配列](JavaScriptの配列)  
 * [オブジェクトの宣言](Javascriptのオブジェクト#定義)  
