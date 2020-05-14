@@ -17,7 +17,7 @@ String の `indexOf` メソッドや Object の `toString` メソッドといっ
 Objet.prototype や String.prototype から列挙可能でないプロパティを継承しています  
 * 任意の順序でオブジェクトのプロパティに対して反復します
 * なので配列の繰り返しでもただデータであるインデックスの順番ではなく任意の順序で反復します  
-(for, for...ofを使ってください。)
+(`for`, `for...of`を使ってください。)
 
 
 
