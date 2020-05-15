@@ -42,3 +42,5 @@
 * [演算子](JavaScriptの演算子)  
 * 条件分岐  
 －[三項演算子](JavaScriptの演算子#三項演算子)  
+－[if](if(JavaScript))  
+－[switch](switch(JavaScript))  
