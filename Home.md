@@ -46,4 +46,6 @@
 －[三項演算子](JavaScriptの演算子#三項演算子)  
 －[if](if(JavaScript))  
 －[switch](switch(JavaScript))  
+* 練習問題 
+[01](https://boxkun001.github.io/training/Practice/JavaScript/JavaScript基礎_03_01.htm)
 * [繰り返し](JavaScriptの繰り返し)
