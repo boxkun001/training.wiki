@@ -46,3 +46,4 @@
 －[三項演算子](JavaScriptの演算子#三項演算子)  
 －[if](if(JavaScript))  
 －[switch](switch(JavaScript))  
+* 繰り返し(JavaScriptの繰り返し)
