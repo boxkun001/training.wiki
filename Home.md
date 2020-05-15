@@ -40,6 +40,8 @@
 
 ## 5月14日
 * [演算子](JavaScriptの演算子)  
+
+## 5月15日
 * 条件分岐  
 －[三項演算子](JavaScriptの演算子#三項演算子)  
 －[if](if(JavaScript))  
