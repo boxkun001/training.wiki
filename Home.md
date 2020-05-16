@@ -1,3 +1,6 @@
+# 現在、ウィキをgitBookに引っ越し中
+<https://boxkun001.gitbook.io/wiki/>
+
 # CSS
 ## 5月7日, 5月8日
 * CSSの練習問題  
